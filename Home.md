@@ -8,7 +8,7 @@
 
 ## Descrição Geral e Espicificação
 
-* [Proposta](https://github.com/LPI-AgendaContatos-Final/001/wiki/Proposta-e-Descri%C3%A7%C3%A3o-Geral)
+* [Proposta](https://github.com/LPI-AgendaContatos/Progressive/wiki/Proposta-e-Descri%C3%A7%C3%A3o-Geral)
 * [Diagrama de Classes](https://github.com/LPI-AgendaContatos/Final/wiki/Diagrama-de-Classe)
 
 ## Objetivos de Estudo
