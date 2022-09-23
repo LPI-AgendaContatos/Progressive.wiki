@@ -1,0 +1,20 @@
+# Projeto LPI
+
+**Nome:** Sistema de Agenda de Contatos
+
+**Missão/Objetivo:**  O trabalho 'Sistema de Agenda de Contatos' proposto pelo Professor Cristiano Maffort - que ministra a disciplina de Linguagem de Programação para as turmas do segundo do curso de informática, visa a aplicação e prática dos conceitos estudados ao longo do ano. Dentre eles há o objetivo de desenvolver aplicações com implementação da linguagem Java, pôr em ação as questões de POO - Programação Orientada a Objetos e ainda cessar quaisquer dúvidas quanto a matéria.
+
+**author :**  @AgathaThalita (agathathalita2004@gmail.com)
+
+## Descrição Geral e Espicificação
+
+* [Proposta](https://github.com/LPI-AgendaContatos-Final/001/wiki/Proposta-e-Descri%C3%A7%C3%A3o-Geral)
+* [Diagrama de Classes](https://github.com/LPI-AgendaContatos/Final/wiki/Diagrama-de-Classe)
+
+## Objetivos de Estudo
+
+* [[...]]
+
+## Projeto Detalhado
+
+* [Passo 001](https://github.com/LPI-AgendaContatos-Final/001/wiki/Projeto-Detalhado#passo-001)
