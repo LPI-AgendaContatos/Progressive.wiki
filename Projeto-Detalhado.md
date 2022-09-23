@@ -1,0 +1,45 @@
+Aqui será explicado a construção do projeto passo a passo, além de considerações, problemas e demais.
+
+# Passo 001 
+**Classes, métodos, atributos e relações**
+
+- Inicialmente iniciamos listando os requisitos funcionais do sistema, que brevemente 
+se tornarão métodos. (TESTE\Main);
+
+- Depois identif# icamos quais serão os objetos\classes e seus respectivos atributos.
+-- A mais importante entre as classes é o 'Contato' (e é o mais complexo também). 
+--- Além dos atributos básicos como nome, e-mail e etc. 
+-- A classe é composta por vários 'Telefones', então é criado uma classe para 
+representá-los e os mesmos são acrescentados ao 'Contato" por meio de 
+uma lista {O uso da lista foi escolhido, mesmo que complexamente, pois não precisa de um tamanho 
+pré-definido, como o vetor.  Mas poderia ser substituída por uma fila ou pilha}.
+-- Cada classe 'Telefone' por sua vez, é composto por um 'Tipo'. Mesmo que seja único, 
+decidi representá-lo através de uma classe, já que tardiamente deveremos listá-las.
+-- E por último, haverá uma classe 'Agenda' onde será agrupado, os contatos, tipos e grupos, 
+por meio de listas. Tais listas serão usadas para a exibição dos "CRUDS".
+
+- Após a listagem dos atributos, iniciamos a construção dos métodos. {Uma boa prática de programação é 
+delegar diferentes objetivos para as classes. Sendo assim, as classes citadas acima serão usadas somente 
+para modelar os objetos, e as ações terão suas próprias classes. Tudo isso será melhor organizado, ou 
+"empacotado", ao adotar o modelo MVC. Então, por enquanto, as ações dividirão espaço com a entrada e 
+saída de dados, já que a interface ainda não foi incrementada}.
+-- O primeiro método é a criação de um 'Contato'. Lemnos os atributos, passamos como parâmetro e inicializamos
+a classe e já adicionamos objeto á lista. 
+--- Ainda não é possível adicionar mais de um telefone por contato. 
+-- Mas as listas de exibições já estão prontas. 
+
+### ERROS, OBSERVAÇÕES E PRÓXIMOS PASSOS:
+- A interação feita por Interactive Console
+- É de vital importância a criação do digrama de classes para o acompanhamento 
+do desenvolvimento do programa. 
+- Estudar sobre interfaces é crucial. 
+- Ter, ao menos, conhecimentos básicos sobre o modelo organizacional MVC.
+
+- Incrementar o método de pesquisa.
+- Adicionar mais de um telefone por contato.
+- Preparar a interação por grupos
+- Tratamento de exceções.
+- Iniciar as interfaces e fazer as devidas alterações necessárias.
+
+
+     
