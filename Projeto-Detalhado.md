@@ -23,7 +23,7 @@ delegar diferentes objetivos para as classes. Sendo assim, as classes citadas ac
 para modelar os objetos, e as ações terão suas próprias classes. Tudo isso será melhor organizado, ou 
 "empacotado", ao adotar o modelo MVC. Então, por enquanto, as ações dividirão espaço com a entrada e 
 saída de dados, já que a interface ainda não foi incrementada}.
- O primeiro método é a criação de um 'Contato'. Lemnos os atributos, passamos como parâmetro e inicializamos
+ O primeiro método é a criação de um 'Contato'. Lemos os atributos, passamos como parâmetro e inicializamos
 a classe e já adicionamos objeto á lista. 
  Ainda não é possível adicionar mais de um telefone por contato. 
  Mas as listas de exibições já estão prontas. 
@@ -41,13 +41,14 @@ a classe e já adicionamos objeto á lista.
  - Tratamento de exceções.
  - Iniciar as interfaces e fazer as devidas alterações necessárias.
 # Passo 002 
-**Modelo MVC, tratamento de exeções, grupos e pesquisa**
+**Modelo MVC, tratamento de exceções, grupos e pesquisa**
 
-1. A 
-> Implementar o modelo organizacional MVC.
+1. Implementar tratamento de exceções.
+> O tratamento de exceções, como o próprio nome diz, tem como função identificar e cuidar de possíveis erros ou resultados não esperados. Então, é bom listarmos tais critérios que devem receber o tratamento.
+Um exemplo clássico de exceção que observamos no sistema de agenda é, ao listar os contatos, tipo e grupos (CRUD), verificar se a lista está vazia, e caso esteja, enviar uma mensagem ao usuário. Pode haver também, outros casos que precisarão ser tratados, cabe a cada programador identifica-los.
 
 2. B
-> Implementar tratamento de exceções.
+> Implementar o modelo organizacional MVC.
 
 3. C
 > Promover interação dos contatos por grupos.
