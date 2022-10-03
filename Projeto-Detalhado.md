@@ -57,7 +57,8 @@ Um exemplo clássico de exceção que observamos no sistema de agenda é, ao lis
 > Incrementar o método de pesquisa.
 
 ### ERROS, OBSERVAÇÕES E PRÓXIMOS PASSOS:
- - A interação feita por Interactive Console
+ - A interação feita por Interactive Console.
+ - Verificar se grupo ou tipo já existe.
  - Iniciar as interfaces e fazer as devidas alterações necessárias.
 
 
