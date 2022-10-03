@@ -53,11 +53,10 @@ Um exemplo clássico de exceção que observamos no sistema de agenda é, ao lis
 3. C
 > Promover interação dos contatos por grupos.
 
-4. D
-> Incrementar o método de pesquisa.
 
 ### ERROS, OBSERVAÇÕES E PRÓXIMOS PASSOS:
  - A interação feita por Interactive Console.
+ - Incrementar o método de pesquisa.
  - Verificar se grupo ou tipo já existe.
  - Iniciar as interfaces e fazer as devidas alterações necessárias.
 
