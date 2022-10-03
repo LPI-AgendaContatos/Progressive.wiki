@@ -13,7 +13,7 @@
 
 ## Objetivos de Estudo
 
-* [Dominado listas](https://www.alura.com.br/conteudo/java-collections--amp?gclid=Cj0KCQjwkOqZBhDNARIsAACsbfLZDb9of_2JbUfteRyv7Jw7f-r9KLD-ypwTRYosCCJMpgRgp7TxxRsaAhh4EALw_wcB)
+* [Dominando listas](https://www.alura.com.br/conteudo/java-collections--amp?gclid=Cj0KCQjwkOqZBhDNARIsAACsbfLZDb9of_2JbUfteRyv7Jw7f-r9KLD-ypwTRYosCCJMpgRgp7TxxRsaAhh4EALw_wcB)
 * [Tratamento de exceções](http://www.universidadejava.com.br/java/java-excecoes/)
 
 ## Projeto Detalhado
