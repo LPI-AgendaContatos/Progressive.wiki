@@ -43,21 +43,24 @@ a classe e já adicionamos objeto á lista.
 # Passo 002 
 **Modelo MVC, tratamento de exceções, grupos e pesquisa**
 
-1. Implementar tratamento de exceções.
+1. A
+> Implementar o modelo organizacional MVC.
+
+2. Implementar tratamento de exceções.
 > O tratamento de exceções, como o próprio nome diz, tem como função identificar e cuidar de possíveis erros ou resultados não esperados. Então, é bom listarmos tais critérios que devem receber o tratamento.
 Um exemplo clássico de exceção que observamos no sistema de agenda é, ao listar os contatos, tipo e grupos (CRUD), verificar se a lista está vazia, e caso esteja, enviar uma mensagem ao usuário. Pode haver também, outros casos que precisarão ser tratados, cabe a cada programador identifica-los.
 
-2. B
-> Implementar o modelo organizacional MVC.
-
-3. C
-> Promover interação dos contatos por grupos.
+3. Promover interação dos contatos por grupos.
+> Como ainda não foram implementadas a interfaces, deve-se interrogar o usuário a respeito se o contato a ser salvo pertence ou não a um grupo. Logo devemos ler o nome do grupo a qual se faz parte. E da mesma forma em que se fez com 'Contato', 'Telefone' e 'Tipo', iniciaremos a classe 'Grupo' com a variável lida e adicionaremos a lista de grupos na agenda e em contatos. 
+_{Mais tardiamente, se faz necessário listar os contatos que fazem parte dos respectivos grupos e não somente os grupos a qual o usuário faz parte, como está até agora. 
+Deve se dar uma atenção especial a esta área quando implementar a interface.}_
 
 
 ### ERROS, OBSERVAÇÕES E PRÓXIMOS PASSOS:
  - A interação feita por Interactive Console.
  - Incrementar o método de pesquisa.
  - Verificar se grupo ou tipo já existe.
+ - Listar os contatos que fazem parte de cada grupo.
  - Iniciar as interfaces e fazer as devidas alterações necessárias.
 
 
