@@ -17,5 +17,5 @@
 
 ## Projeto Detalhado
 
-* [Passo 001](https://github.com/LPI-AgendaContatos/Progressive/wiki/Projeto-Detalhado)
-* [Passo 002](https://github.com/LPI-AgendaContatos/Progressive/wiki/Projeto-Detalhado)
+* [Passo 001](https://github.com/LPI-AgendaContatos/Progressive/wiki/Projeto-Detalhado#passo-001)
+* [Passo 002](https://github.com/LPI-AgendaContatos/Progressive/wiki/Projeto-Detalhado#passo-002)
