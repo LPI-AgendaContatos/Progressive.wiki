@@ -6,7 +6,7 @@ Aqui será explicado a construção do projeto passo a passo, além de considera
 1.  Inicialmente iniciamos listando os requisitos funcionais do sistema, que brevemente 
 se tornarão métodos. (TESTE\Main);
 
-2. Depois identif# icamos quais serão os objetos\classes e seus respectivos atributos.
+2. Depois identificamos quais serão os objetos\classes e seus respectivos atributos.
 >  A mais importante entre as classes é o 'Contato' (e é o mais complexo também). 
  Além dos atributos básicos como nome, e-mail e etc. 
  A classe é composta por vários 'Telefones', então é criado uma classe para representá-los e os mesmos são acrescentados ao 'Contato" por meio de 
@@ -39,6 +39,24 @@ a classe e já adicionamos objeto á lista.
  - Adicionar mais de um telefone por contato.
  - Preparar a interação por grupos
  - Tratamento de exceções.
+ - Iniciar as interfaces e fazer as devidas alterações necessárias.
+# Passo 002 
+**Modelo MVC, tratamento de exeções, grupos e pesquisa**
+
+1. A 
+> Implementar o modelo organizacional MVC.
+
+2. B
+> Implementar tratamento de exceções.
+
+3. C
+> Promover interação dos contatos por grupos.
+
+4. D
+> Incrementar o método de pesquisa.
+
+### ERROS, OBSERVAÇÕES E PRÓXIMOS PASSOS:
+ - A interação feita por Interactive Console
  - Iniciar as interfaces e fazer as devidas alterações necessárias.
 
 
