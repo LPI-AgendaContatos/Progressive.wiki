@@ -10,7 +10,7 @@
 
 * [Proposta](https://github.com/LPI-AgendaContatos/Progressive/wiki/Proposta-e-Descri%C3%A7%C3%A3o-Geral)
 * [Diagrama de Classes](https://github.com/LPI-AgendaContatos/Progressive/wiki/Diagrama-de-Classes)
-
+* [Diagrama de Package]
 ## Objetivos de Estudo
 
 * [Dominando listas](https://www.alura.com.br/conteudo/java-collections--amp?gclid=Cj0KCQjwkOqZBhDNARIsAACsbfLZDb9of_2JbUfteRyv7Jw7f-r9KLD-ypwTRYosCCJMpgRgp7TxxRsaAhh4EALw_wcB)
