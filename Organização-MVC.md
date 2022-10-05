@@ -18,5 +18,5 @@ Abriga as Interfaces(Java Swing)
 ????
 
 ### Common
-tratamento de exceções 
-persistência
+* tratamento de exceções 
+* persistência
